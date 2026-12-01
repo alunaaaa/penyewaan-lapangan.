@@ -1,0 +1,13 @@
+# Library
+node_modules/
+
+# File konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Hasil build
+dist/
+
+# Log
+*.log
